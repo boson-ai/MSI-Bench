@@ -9,7 +9,7 @@
 
 ## Updates
 
-- **2026-12-01** The MSI-Bench paper is accepted to AAAI 2027 (AAAI-27).
+- **2026-12-01** The MSI-Bench paper is accepted to AAAI 2027🎉.
 - **2026-11-18** v2 leaderboard: GPT Live 1 added (full-duplex streaming protocol, see the v2 results table). v2 tool-call scoring now ignores a call to a read-only tool that the gold does not require; the dataset lists those tools per case in `eval.tool_validation.read_only_call_names`. Existing v2 APR moves by at most 0.3.
 - **2026-11-12** MSI-Bench v2 released: 624 cases, 2 to 4 speakers, a full-duplex floor layer and real room acoustics. Published under `v2/` on the [HuggingFace dataset](https://huggingface.co/datasets/M2cha4l1124/MSI-Bench/tree/main/v2) (CC BY-NC 4.0). v1 stays at the dataset root.
 - **2026-09-21** MSI-Bench v1 released with the paper ([arXiv:2609.24812](https://arxiv.org/abs/2609.24812)): 1,152 cases, 2 or 3 speakers (CC BY 4.0).
